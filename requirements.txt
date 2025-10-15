@@ -1,0 +1,13 @@
+streamlit
+librosa
+matplotlib
+numpy
+pandas
+Pillow
+torch
+torchvision
+pyaml
+python-docx
+transformers
+librosa
+streamlit_authenticator
